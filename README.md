@@ -80,6 +80,7 @@ Collection of my LeetCode solutions in Java.
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/0053-maximum-subarray) |
+| [0075-sort-colors](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0136-single-number](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/0169-majority-element) |
@@ -115,6 +116,7 @@ Collection of my LeetCode solutions in Java.
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/0242-valid-anagram) |
@@ -131,6 +133,7 @@ Collection of my LeetCode solutions in Java.
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/0027-remove-element) |
+| [0075-sort-colors](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/0344-reverse-string) |
@@ -165,4 +168,12 @@ Collection of my LeetCode solutions in Java.
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/SonamAhirwar01/leetcode-solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
